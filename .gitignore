@@ -1,0 +1,44 @@
+cat > .gitignore <<'EOF'
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Private data
+data/
+samples/
+*.db
+*.sqlite
+*.sqlite3
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+*.pkl
+
+# Downloaded AI models
+models/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+
+# System files
+*:Zone.Identifier
+.vscode/
+.idea/
+EOF
