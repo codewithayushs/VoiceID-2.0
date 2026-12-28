@@ -1,6 +1,40 @@
 cat > README.md <<'EOF'
 # VoiceID 2.0
 
+## Project Evolution
+
+VoiceID started as an experimental voice classification
+project and gradually evolved into a personalized AI
+voice assistant.
+
+### Phase 1: CNN-Based Gender Classification
+- Extracted MFCC features from audio samples.
+- Trained a CNN for gender classification.
+- Achieved 95.44% classification accuracy.
+
+### Phase 2: CNN-LSTM Age Classification
+- Combined CNN feature extraction with LSTM-based
+  temporal learning.
+- Classified speakers into five age groups.
+- Achieved 64.62% classification accuracy.
+
+### Phase 3: Speaker Verification
+- Shifted from demographic classification to
+  individual speaker verification.
+- Integrated SpeechBrain's ECAPA-TDNN model.
+- Implemented voice embeddings and cosine similarity.
+
+### Phase 4: VoiceID 2.0
+- Integrated wake-word detection using openWakeWord.
+- Added speech recognition using Faster Whisper.
+- Implemented encrypted speaker storage, personalized
+  preferences, intent detection and system automation.
+
+This evolution reflects my learning journey from
+training classification models to integrating
+multiple AI components into a working application.
+
+
 A personalized AI voice assistant with speaker verification
 and wake-word detection, developed using Python.
 
